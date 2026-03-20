@@ -7,7 +7,7 @@ function Header() {
     <header className="header">
       <div className="header-logo">
         <span></span>
-        <strong>My Daily Habits</strong>
+        <strong> HÁBITOS ATÔMICOS </strong>
       </div>
 
       <nav className="header-nav">

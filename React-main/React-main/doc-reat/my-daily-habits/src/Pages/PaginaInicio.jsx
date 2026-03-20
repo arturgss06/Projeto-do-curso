@@ -10,7 +10,7 @@ function PaginaInicio() {
 
   return (
     <main className="pagina-inicio">
-      <h1>My Daily Habits</h1>
+      <h2> ROTINA DE HÁBITOS </h2>
       <p>Construindo uma rotina melhor, um hábito por vez.</p>
 
       <div className="resumo">
